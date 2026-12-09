@@ -1,4 +1,5 @@
 #include<stdio.h>
+#include<math.h>
    int main(){
     int n1,n2,sum;
     printf("please enter your first number\n");
